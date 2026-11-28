@@ -19,12 +19,28 @@ freeCodeCamp-Daily-Coding-Challenges/
 │
 ├── README.md
 │
-├── Character_Count/
+├── 01_Character_Count/
 │   ├── character_count.py
 │   └── README.md
 │
-└── Next_Challenge/
-    ├── solution.py
+├── 02_Message_Validator/
+│   ├── message_validator.py
+│   └── README.md
+│
+├── 03_FizzBuzz/
+│   ├── fizz_buzz.py
+│   └── README.md
+│
+├── 04_BuzzFizz/
+│   ├── buzz_fizz.py
+│   └── README.md
+│
+├── 05_Whats_My_Age_Again/
+│   ├── whats_my_age_again.py
+│   └── README.md
+│
+└── 06_Word_Guesser/
+    ├── word_guesser.py
     └── README.md
 ```
 
@@ -38,6 +54,13 @@ Each challenge has its own folder containing:
 | No. | Challenge | Concepts | Status |
 |---|---|---|---|
 | 01 | Character Count | Dictionaries, Strings, Loops, Sorting | ✅ Completed |
+| 02 | Message Validator | Strings, Lists, Loops, `enumerate()` | ✅ Completed |
+| 03 | FizzBuzz | Loops, Conditions, Modulo Operator | ✅ Completed |
+| 04 | BuzzFizz | Lists, `enumerate()`, Conditional Logic | ✅ Completed |
+| 05 | What's My Age Again? | Strings, Type Conversion, Logical Operators | ✅ Completed |
+| 06 | Word Guesser | Strings, Dictionaries, Frequency Counting, Algorithm Optimization | ✅ Completed |
+
+**Progress: 6 coding challenges completed!** 🚀
 
 ## 🛠️ Technologies
 
@@ -62,6 +85,8 @@ For every coding challenge, I aim to:
 This repository is part of my continuous learning journey.
 
 I believe consistent practice, curiosity, and learning from mistakes are essential to becoming a better developer.
+
+Every challenge teaches me something new, whether it's understanding a Python concept, improving my logic, or finding a more efficient solution.
 
 **One problem at a time. One step closer to becoming a better developer.** 🚀
 
